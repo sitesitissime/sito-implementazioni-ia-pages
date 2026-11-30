@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "catalogVersion": "2026-09-06.1",
-  "savedAt": "2026-09-11T12:13:35.997Z",
+  "catalogVersion": "2026-11-30.1",
+  "savedAt": "2026-11-30T16:14:32.464Z",
   "home": {
     "configuratorLabel": "Personalizza il tuo pacchetto",
     "configuratorHint": "Scegli solo ciò che ti serve",
@@ -12,8 +12,8 @@
     "title": "La tua soluzione, su misura",
     "intro": "Seleziona un pacchetto completo oppure combina i singoli servizi più adatti alla tua attività.",
     "instruction": "Seleziona un pacchetto per includere tutti i suoi servizi. Apri i dettagli per personalizzare la selezione.",
-    "pricingExplanation": "Le fasce mostrate nella homepage coprono progetti con perimetri diversi. Qui ogni voce usa una stima puntuale per una configurazione standard; la proposta finale viene definita dopo la verifica tecnica.",
-    "pricingNote": "Gli importi sono indicativi. La proposta definitiva viene definita dopo la verifica di integrazioni, volumi e requisiti. Eventuali costi di piattaforme e consumi esterni sono indicati separatamente."
+    "pricingExplanation": "Le fasce mostrate nella homepage coprono progetti con perimetri diversi. Nel configuratore, selezionando tutti i moduli di un gruppo si applica il prezzo del pacchetto completo; con una selezione parziale si sommano i prezzi dei moduli scelti.",
+    "pricingNote": "Listino standard del 30 novembre 2026, IVA esclusa se dovuta. Prima dell’ordine concordiamo fonti, volumi e integrazioni. Telefonia, messaggistica, API, licenze, consumi e infrastruttura dedicata sono esclusi; gli extra e gli sviluppi su misura richiedono un preventivo separato."
   },
   "chat": {
     "title": "Parliamone direttamente",
@@ -26,15 +26,15 @@
   "packages": [
     {
       "id": "customer-service",
-      "completeSetupCents": 500000,
-      "completeMonthlyCents": 50000,
+      "completeSetupCents": 385600,
+      "completeMonthlyCents": 9900,
       "modules": [
         {
           "id": "customer-chat-email",
           "name": "Assistenza clienti su chat, sito ed email",
           "description": "Risponde usando informazioni aziendali approvate e passa i casi non risolvibili a una persona.",
-          "setupCents": 90000,
-          "monthlyCents": 9000,
+          "setupCents": 101000,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Contenuti aziendali aggiornati, regole di risposta e accesso ai canali scelti.",
           "scope": "Canali, volumi, lingue, fonti informative e modalità di passaggio all’operatore."
@@ -43,8 +43,8 @@
           "id": "customer-phone",
           "name": "Assistenza telefonica e passaggio all’operatore",
           "description": "Gestisce richieste telefoniche nel perimetro concordato e trasferisce all’operatore quando necessario.",
-          "setupCents": 110000,
-          "monthlyCents": 11000,
+          "setupCents": 146100,
+          "monthlyCents": 5900,
           "visible": true,
           "prerequisite": "Telefonia collegabile, numerazione disponibile e regole di escalation.",
           "scope": "Numero di chiamate, durata, lingue, orari concordati e integrazione telefonica."
@@ -53,8 +53,8 @@
           "id": "customer-quotes",
           "name": "Preparazione di preventivi e proposte commerciali",
           "description": "Raccoglie i dati necessari e prepara bozze secondo listini e regole definite.",
-          "setupCents": 45000,
-          "monthlyCents": 4000,
+          "setupCents": 59400,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Listini, condizioni e regole commerciali aggiornate.",
           "scope": "Tipi di preventivo, eccezioni, approvazioni e collegamenti ai sistemi aziendali."
@@ -64,7 +64,7 @@
           "name": "Classificazione e smistamento delle richieste",
           "description": "Riconosce la categoria della richiesta e la inoltra al reparto o alla persona corretta.",
           "setupCents": 35000,
-          "monthlyCents": 3000,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Categorie, destinatari e regole di instradamento definite.",
           "scope": "Canali, categorie, volumi ed eccezioni da gestire."
@@ -73,8 +73,8 @@
           "id": "customer-bookings",
           "name": "Prenotazioni, disponibilità, conferme e promemoria",
           "description": "Gestisce disponibilità, prenotazioni, spostamenti, cancellazioni e liste d’attesa.",
-          "setupCents": 55000,
-          "monthlyCents": 5000,
+          "setupCents": 64800,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Calendario o gestionale collegabile e regole di disponibilità.",
           "scope": "Sedi, risorse, calendari, promemoria, volumi e politiche di modifica."
@@ -83,8 +83,8 @@
           "id": "customer-orders",
           "name": "Gestione ordini e controllo delle incongruenze",
           "description": "Trasforma le richieste in ordini strutturati e segnala dati discordanti prima della conferma.",
-          "setupCents": 50000,
-          "monthlyCents": 5000,
+          "setupCents": 94600,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Catalogo, codici prodotto, regole ordine e sistema di destinazione.",
           "scope": "Formati in ingresso, righe d’ordine, controlli, volumi e approvazioni."
@@ -93,8 +93,8 @@
           "id": "customer-crm",
           "name": "Aggiornamento CRM, trattative e prossime azioni",
           "description": "Aggiorna clienti, fasi e attività nel CRM quando avvengono eventi concordati.",
-          "setupCents": 35000,
-          "monthlyCents": 3000,
+          "setupCents": 59400,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "CRM con accesso autorizzato, campi e fasi definiti.",
           "scope": "CRM, oggetti, campi, eventi, permessi e frequenza degli aggiornamenti."
@@ -103,8 +103,8 @@
           "id": "customer-followup",
           "name": "Follow-up e recupero dei clienti inattivi",
           "description": "Prepara ricontatti secondo tempi e criteri concordati, senza invii indiscriminati.",
-          "setupCents": 40000,
-          "monthlyCents": 6000,
+          "setupCents": 48100,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Consensi applicabili, storico clienti e regole di ricontatto.",
           "scope": "Criteri di inattività, canali, frequenza, contenuti e approvazioni."
@@ -113,8 +113,8 @@
           "id": "customer-reports",
           "name": "Report su richieste, conversioni e abbandoni",
           "description": "Evidenzia richieste frequenti, passaggi critici e risultati aggregati del processo.",
-          "setupCents": 40000,
-          "monthlyCents": 4000,
+          "setupCents": 40800,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Dati storici e definizioni condivise degli indicatori.",
           "scope": "Fonti, qualità dei dati, periodicità, indicatori e destinatari."
@@ -123,15 +123,15 @@
     },
     {
       "id": "content-catalogues",
-      "completeSetupCents": 200000,
-      "completeMonthlyCents": 35000,
+      "completeSetupCents": 175100,
+      "completeMonthlyCents": 5900,
       "modules": [
         {
           "id": "content-social",
           "name": "Creazione di post, caption e storie social",
           "description": "Prepara testi e materiali social partendo da prodotti, servizi, promozioni ed eventi forniti.",
           "setupCents": 35000,
-          "monthlyCents": 7000,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Materiali di marca, informazioni corrette e canali di destinazione definiti.",
           "scope": "Numero di contenuti, formati, lingue, revisioni e approvazione prima dell’uso."
@@ -140,8 +140,8 @@
           "id": "content-web-seo",
           "name": "Testi promozionali per sito, newsletter e SEO",
           "description": "Crea testi promozionali e descrizioni SEO coerenti con informazioni e tono del brand.",
-          "setupCents": 25000,
-          "monthlyCents": 4000,
+          "setupCents": 25400,
+          "monthlyCents": 900,
           "visible": true,
           "prerequisite": "Brief, tono di voce, offerta e parole chiave disponibili.",
           "scope": "Tipi di pagina, lunghezza, lingue, volumi e ciclo di revisione."
@@ -150,8 +150,8 @@
           "id": "content-products",
           "name": "Schede prodotto, descrizioni, tag e caratteristiche",
           "description": "Trasforma dati di prodotto in schede strutturate, descrizioni e metadati coerenti.",
-          "setupCents": 35000,
-          "monthlyCents": 6000,
+          "setupCents": 37500,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Dati prodotto affidabili, campi richiesti e struttura del catalogo.",
           "scope": "Numero di prodotti, qualità delle fonti, campi, varianti e destinazioni."
@@ -160,8 +160,8 @@
           "id": "content-images",
           "name": "Immagini commerciali, formati e varianti grafiche",
           "description": "Adatta fotografie a formati concordati e prepara varianti grafiche promozionali.",
-          "setupCents": 40000,
-          "monthlyCents": 7000,
+          "setupCents": 46200,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Fotografie utilizzabili, linee grafiche e diritti sui materiali.",
           "scope": "Numero di immagini, formati, interventi richiesti e revisioni."
@@ -170,8 +170,8 @@
           "id": "content-translations",
           "name": "Traduzioni e varianti dei testi",
           "description": "Prepara traduzioni e varianti mantenendo significato, struttura e tono approvati.",
-          "setupCents": 20000,
-          "monthlyCents": 4000,
+          "setupCents": 25200,
+          "monthlyCents": 900,
           "visible": true,
           "prerequisite": "Testi sorgente approvati e lingue di destinazione definite.",
           "scope": "Lingue, quantità, terminologia, revisione umana e frequenza."
@@ -180,8 +180,8 @@
           "id": "content-catalog-db",
           "name": "Elaborazione di cataloghi a partire da database",
           "description": "Genera cataloghi coerenti a partire da dati strutturati e campi concordati.",
-          "setupCents": 45000,
-          "monthlyCents": 7000,
+          "setupCents": 88600,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Database o esportazione accessibile con dati sufficientemente completi.",
           "scope": "Schema dati, quantità, frequenza, formato di uscita e controlli qualità."
@@ -190,15 +190,15 @@
     },
     {
       "id": "sales-conversations",
-      "completeSetupCents": 250000,
-      "completeMonthlyCents": 28000,
+      "completeSetupCents": 214800,
+      "completeMonthlyCents": 6900,
       "modules": [
         {
           "id": "sales-signals",
           "name": "Analisi di esigenze, obiezioni, budget e prossimi passi",
           "description": "Estrae dalle conversazioni informazioni commerciali concrete e azioni successive.",
-          "setupCents": 80000,
-          "monthlyCents": 9000,
+          "setupCents": 95600,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Registrazioni o trascrizioni raccolte con modalità e informative applicabili.",
           "scope": "Fonti, lingue, volumi, categorie da rilevare e qualità delle trascrizioni."
@@ -207,8 +207,8 @@
           "id": "sales-crm-summary",
           "name": "Riepiloghi delle conversazioni e inserimento nel CRM",
           "description": "Prepara riepiloghi strutturati e li inserisce nel CRM quando il flusso è autorizzato.",
-          "setupCents": 50000,
-          "monthlyCents": 5000,
+          "setupCents": 77500,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "CRM collegabile, campi di destinazione e permessi definiti.",
           "scope": "CRM, campi, formati, volumi, approvazioni ed eccezioni."
@@ -217,8 +217,8 @@
           "id": "sales-aggregate",
           "name": "Analisi aggregata delle vendite concluse e perse",
           "description": "Confronta pattern ricorrenti su gruppi di conversazioni senza classifiche individuali.",
-          "setupCents": 80000,
-          "monthlyCents": 9000,
+          "setupCents": 112000,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Esiti commerciali affidabili collegabili alle conversazioni.",
           "scope": "Periodo, segmenti, indicatori, qualità dati e soglie minime di aggregazione."
@@ -227,8 +227,8 @@
           "id": "sales-process-report",
           "name": "Report delle criticità e suggerimenti sul processo commerciale",
           "description": "Evidenzia criticità ricorrenti e passaggi del processo da approfondire.",
-          "setupCents": 40000,
-          "monthlyCents": 5000,
+          "setupCents": 43500,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Obiettivi del processo e dati aggregati disponibili.",
           "scope": "Periodicità, destinatari, indicatori e processo di revisione."
@@ -237,15 +237,15 @@
     },
     {
       "id": "document-compliance",
-      "completeSetupCents": 250000,
-      "completeMonthlyCents": 25000,
+      "completeSetupCents": 230300,
+      "completeMonthlyCents": 7900,
       "modules": [
         {
           "id": "docs-completeness",
           "name": "Controllo di completezza, campi, firme presenti, date e scadenze",
           "description": "Verifica presenza e completezza formale; la presenza di una firma non ne certifica l’autenticità.",
-          "setupCents": 60000,
-          "monthlyCents": 6000,
+          "setupCents": 79400,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Documenti campione, campi attesi e regole di completezza.",
           "scope": "Tipi di file, campi, volumi, qualità scansioni e tolleranze."
@@ -254,8 +254,8 @@
           "id": "docs-consistency",
           "name": "Individuazione di incoerenze tra più documenti",
           "description": "Confronta dati fra file e segnala valori discordanti da verificare.",
-          "setupCents": 70000,
-          "monthlyCents": 7000,
+          "setupCents": 107200,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Documenti correlabili e criteri di confronto definiti.",
           "scope": "Famiglie documentali, chiavi di collegamento, volumi e soglie."
@@ -264,8 +264,8 @@
           "id": "docs-rules",
           "name": "Confronto con checklist, regole e fonti autorizzate",
           "description": "Applica checklist e regole configurate usando esclusivamente fonti autorizzate.",
-          "setupCents": 80000,
-          "monthlyCents": 8000,
+          "setupCents": 128800,
+          "monthlyCents": 4900,
           "visible": true,
           "prerequisite": "Checklist aggiornate, fonti disponibili e responsabilità di revisione.",
           "scope": "Numero e complessità delle regole, aggiornamenti e tracciabilità."
@@ -274,8 +274,8 @@
           "id": "docs-anomalies",
           "name": "Segnalazione delle anomalie e riepilogo della pratica",
           "description": "Raccoglie le possibili anomalie in un riepilogo per la verifica umana.",
-          "setupCents": 40000,
-          "monthlyCents": 4000,
+          "setupCents": 43500,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Criteri di priorità e destinatari delle segnalazioni.",
           "scope": "Formato del riepilogo, severità, volumi, notifiche e integrazioni."
@@ -284,15 +284,15 @@
     },
     {
       "id": "meetings-operations",
-      "completeSetupCents": 360000,
-      "completeMonthlyCents": 40000,
+      "completeSetupCents": 295700,
+      "completeMonthlyCents": 8900,
       "modules": [
         {
           "id": "meetings-transcription",
           "name": "Trascrizione delle riunioni, riepiloghi e decisioni",
           "description": "Trasforma riunioni autorizzate in trascrizioni, riepiloghi e decisioni verificabili.",
-          "setupCents": 65000,
-          "monthlyCents": 7000,
+          "setupCents": 75600,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Registrazioni o piattaforma riunioni accessibile e informative applicabili.",
           "scope": "Durata, numero di riunioni, lingue, qualità audio e formato dei risultati."
@@ -301,8 +301,8 @@
           "id": "meetings-tasks",
           "name": "Creazione di attività, assegnazioni e scadenze",
           "description": "Estrae attività e scadenze e le prepara nel sistema concordato o per approvazione.",
-          "setupCents": 45000,
-          "monthlyCents": 4000,
+          "setupCents": 50200,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Sistema attività collegabile e regole di assegnazione.",
           "scope": "Strumento, campi, responsabili, approvazioni, volumi ed eccezioni."
@@ -311,8 +311,8 @@
           "id": "operations-data",
           "name": "Raccolta e consolidamento dei dati operativi",
           "description": "Unisce dati autorizzati da più fonti in una vista operativa coerente.",
-          "setupCents": 65000,
-          "monthlyCents": 7000,
+          "setupCents": 102600,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Fonti identificabili, accessi autorizzati e definizioni condivise.",
           "scope": "Numero di fonti, qualità, frequenza, trasformazioni e volume."
@@ -321,8 +321,8 @@
           "id": "operations-reports",
           "name": "Report su andamento, anomalie e attività bloccate",
           "description": "Evidenzia trend, anomalie e blocchi relativi a processi e attività.",
-          "setupCents": 50000,
-          "monthlyCents": 6000,
+          "setupCents": 66700,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Indicatori, soglie e fonti operative definiti.",
           "scope": "Indicatori, frequenza, destinatari, fonti e profondità storica."
@@ -331,8 +331,8 @@
           "id": "operations-updates",
           "name": "Raccolta di aggiornamenti e note vocali",
           "description": "Trasforma aggiornamenti autorizzati e note vocali in informazioni operative strutturate.",
-          "setupCents": 45000,
-          "monthlyCents": 5000,
+          "setupCents": 51600,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Canali abilitati, informative e struttura degli aggiornamenti.",
           "scope": "Canali, utenti, volumi, lingue, conservazione e approvazioni."
@@ -341,8 +341,8 @@
           "id": "operations-assistant",
           "name": "Assistente per titolare e manager con priorità operative",
           "description": "Riassume la situazione e segnala priorità senza valutare automaticamente i singoli lavoratori.",
-          "setupCents": 90000,
-          "monthlyCents": 11000,
+          "setupCents": 118000,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Fonti consolidate, priorità aziendali e destinatari autorizzati.",
           "scope": "Fonti, indicatori, frequenza, ruoli, accessi e modalità di allerta."
@@ -351,15 +351,15 @@
     },
     {
       "id": "commercial-radar",
-      "completeSetupCents": 275000,
-      "completeMonthlyCents": 45000,
+      "completeSetupCents": 247800,
+      "completeMonthlyCents": 8900,
       "modules": [
         {
           "id": "radar-interest",
           "name": "Ricerca di segnali pubblici di interesse e potenziali clienti",
           "description": "Raccoglie segnali pertinenti da fonti pubblicamente accessibili senza promettere conversioni.",
-          "setupCents": 65000,
-          "monthlyCents": 11000,
+          "setupCents": 98000,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Target, territori, servizi e fonti consentite definiti.",
           "scope": "Fonti, frequenza, territorio, lingue, volume e criteri di pertinenza."
@@ -368,8 +368,8 @@
           "id": "radar-opportunities",
           "name": "Monitoraggio di bandi, aperture e nuove opportunità",
           "description": "Monitora fonti pubbliche concordate per bandi, aperture e segnali commerciali.",
-          "setupCents": 50000,
-          "monthlyCents": 8000,
+          "setupCents": 62100,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Tipi di opportunità, territorio e fonti individuati.",
           "scope": "Copertura delle fonti, frequenza, filtri, territori e notifiche."
@@ -378,8 +378,8 @@
           "id": "radar-priority",
           "name": "Classificazione e priorità dei lead con motivazione",
           "description": "Ordina opportunità con criteri trasparenti e mostra i segnali che sostengono la priorità.",
-          "setupCents": 40000,
-          "monthlyCents": 6000,
+          "setupCents": 43500,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Criteri commerciali, esclusioni e dati minimi concordati.",
           "scope": "Criteri, pesi, soglie, revisione umana e integrazione CRM."
@@ -388,8 +388,8 @@
           "id": "radar-competitors",
           "name": "Monitoraggio dei concorrenti e dei cambiamenti pubblici",
           "description": "Rileva cambiamenti pubblici su siti, servizi, prezzi e comunicazioni selezionate.",
-          "setupCents": 55000,
-          "monthlyCents": 9000,
+          "setupCents": 94000,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Elenco concorrenti e fonti pubbliche pertinenti.",
           "scope": "Numero di soggetti, fonti, frequenza, cambiamenti e profondità storica."
@@ -398,8 +398,8 @@
           "id": "radar-reviews",
           "name": "Analisi delle recensioni e dei problemi ricorrenti",
           "description": "Analizza recensioni accessibili e individua temi ricorrenti senza inventare dati mancanti.",
-          "setupCents": 40000,
-          "monthlyCents": 6000,
+          "setupCents": 59400,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Piattaforme accessibili, perimetro e periodo definiti.",
           "scope": "Piattaforme, volumi, lingue, frequenza e categorie di analisi."
@@ -408,8 +408,8 @@
           "id": "radar-alerts",
           "name": "Report periodici e avvisi sulle variazioni significative",
           "description": "Produce report e avvisi sulle variazioni rilevanti secondo soglie concordate.",
-          "setupCents": 25000,
-          "monthlyCents": 5000,
+          "setupCents": 34800,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Destinatari, frequenza e soglie di rilevanza definiti.",
           "scope": "Formato, periodicità, canali, soglie e destinatari."
@@ -418,15 +418,15 @@
     },
     {
       "id": "inventory-scorte",
-      "completeSetupCents": 350000,
-      "completeMonthlyCents": 35000,
+      "completeSetupCents": 327500,
+      "completeMonthlyCents": 9900,
       "modules": [
         {
           "id": "inventory-monitoring",
           "name": "Monitoraggio di giacenze, vendite e consumi",
           "description": "Raccoglie stock, vendite, consumi e movimenti per una vista aggiornata del magazzino.",
-          "setupCents": 70000,
-          "monthlyCents": 7000,
+          "setupCents": 92900,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Dati di magazzino accessibili e codici prodotto coerenti.",
           "scope": "Sedi, prodotti, fonti, frequenza, qualità dati e volumi."
@@ -435,8 +435,8 @@
           "id": "inventory-forecast",
           "name": "Previsione di carenze ed eccessi con storico e stagionalità",
           "description": "Stima possibili carenze ed eccessi; le previsioni dipendono dalla qualità dei dati.",
-          "setupCents": 100000,
-          "monthlyCents": 10000,
+          "setupCents": 163300,
+          "monthlyCents": 4900,
           "visible": true,
           "prerequisite": "Storico sufficiente, stagionalità e tempi di consegna disponibili.",
           "scope": "Orizzonte, granularità, storico, prodotti, stagionalità e metriche di verifica."
@@ -445,8 +445,8 @@
           "id": "inventory-alerts",
           "name": "Segnalazioni di riordino, scadenze e prodotti fermi",
           "description": "Suggerisce quando verificare un riordino e segnala scadenze o immobilizzi; non invia ordini non autorizzati.",
-          "setupCents": 65000,
-          "monthlyCents": 6000,
+          "setupCents": 76900,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Soglie, scadenze, lead time e responsabilità decisionali definite.",
           "scope": "Prodotti, soglie, canali, frequenza, destinatari e approvazioni."
@@ -455,8 +455,8 @@
           "id": "inventory-reports",
           "name": "Report automatici sullo stato del magazzino",
           "description": "Genera report periodici su stock, movimenti, rischi e anomalie concordate.",
-          "setupCents": 45000,
-          "monthlyCents": 4000,
+          "setupCents": 54800,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Indicatori e fonti dati del magazzino disponibili.",
           "scope": "Indicatori, frequenza, sedi, formati e destinatari."
@@ -465,8 +465,8 @@
           "id": "inventory-external",
           "name": "Integrazione di segnali esterni e criticità dei fornitori",
           "description": "Incrocia segnali esterni autorizzati con i dati di magazzino per evidenziare rischi da verificare.",
-          "setupCents": 70000,
-          "monthlyCents": 8000,
+          "setupCents": 112600,
+          "monthlyCents": 4000,
           "visible": true,
           "prerequisite": "Fonti esterne selezionate e dati fornitori correlabili.",
           "scope": "Fonti, fornitori, frequenza, criteri di rilevanza e copertura."
@@ -475,15 +475,15 @@
     },
     {
       "id": "knowledge-base",
-      "completeSetupCents": 275000,
-      "completeMonthlyCents": 30000,
+      "completeSetupCents": 269800,
+      "completeMonthlyCents": 7900,
       "modules": [
         {
           "id": "knowledge-assistant",
           "name": "Assistente sui documenti aziendali con riferimenti alle fonti",
           "description": "Risponde sui documenti autorizzati indicando la fonte usata.",
-          "setupCents": 90000,
-          "monthlyCents": 10000,
+          "setupCents": 154200,
+          "monthlyCents": 4900,
           "visible": true,
           "prerequisite": "Documenti organizzati e regole di accesso per ruolo.",
           "scope": "Numero e formato dei documenti, utenti, permessi, lingue e aggiornamenti."
@@ -492,8 +492,8 @@
           "id": "knowledge-extraction",
           "name": "Estrazione di dati da PDF, moduli e scansioni",
           "description": "Estrae campi concordati da documenti e scansioni con controlli sui casi incerti.",
-          "setupCents": 50000,
-          "monthlyCents": 5000,
+          "setupCents": 80700,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Campioni rappresentativi e campi da estrarre definiti.",
           "scope": "Formati, qualità scansioni, campi, volumi e soglie di revisione."
@@ -502,8 +502,8 @@
           "id": "knowledge-entry",
           "name": "Inserimento dei dati in database, fogli e gestionali",
           "description": "Inserisce dati strutturati nei sistemi autorizzati secondo regole concordate.",
-          "setupCents": 40000,
-          "monthlyCents": 4000,
+          "setupCents": 70700,
+          "monthlyCents": 2900,
           "visible": true,
           "prerequisite": "Sistema di destinazione collegabile, schema e permessi disponibili.",
           "scope": "Destinazioni, campi, volumi, validazioni, autorizzazioni ed errori."
@@ -512,8 +512,8 @@
           "id": "knowledge-summary",
           "name": "Riassunto e confronto di documenti e archivi",
           "description": "Riassume documenti lunghi e confronta informazioni distribuite in archivi autorizzati.",
-          "setupCents": 35000,
-          "monthlyCents": 3000,
+          "setupCents": 37500,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Documenti accessibili e criteri di confronto definiti.",
           "scope": "Formati, quantità, lingue, lunghezza, frequenza e tipo di confronto."
@@ -522,8 +522,8 @@
           "id": "knowledge-procedures",
           "name": "Formalizzazione delle procedure e del know-how interno",
           "description": "Trasforma spiegazioni ed esempi aziendali in procedure strutturate da approvare.",
-          "setupCents": 25000,
-          "monthlyCents": 3000,
+          "setupCents": 39400,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Esperti disponibili, materiali esistenti e responsabile di approvazione.",
           "scope": "Numero di procedure, profondità, revisioni e frequenza di aggiornamento."
@@ -532,8 +532,8 @@
           "id": "knowledge-training",
           "name": "Onboarding, spiegazioni, quiz e checklist formative",
           "description": "Crea percorsi e strumenti formativi senza usare i risultati per classifiche automatiche dei dipendenti.",
-          "setupCents": 35000,
-          "monthlyCents": 5000,
+          "setupCents": 40800,
+          "monthlyCents": 2400,
           "visible": true,
           "prerequisite": "Contenuti approvati, destinatari e obiettivi formativi definiti.",
           "scope": "Percorsi, ruoli, lingue, quiz, aggiornamenti e modalità di verifica."
